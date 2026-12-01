@@ -1,0 +1,7 @@
+# Lenguaje de Programación para Economistas I - UNTRM Filial Utcubamba
+# Instalación: pip install -r requirements.txt
+pandas>=2.0
+openpyxl>=3.1
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.13
